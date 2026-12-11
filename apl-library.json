@@ -1,0 +1,20 @@
+{
+  "name": "dapr_ext_fastapi",
+  "package": "dapr-ext-fastapi",
+  "version": "1.0.0",
+  "title": "مكتبة dapr_ext_fastapi للغة APL",
+  "description": "مكتبة dapr للغة APL. كلمات عربية للغة APL تلف حزمة dapr.",
+  "entry": "dapr_ext_fastapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dapr-ext-fastapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dapr_ext_fastapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dapr_ext_fastapi"
+}
