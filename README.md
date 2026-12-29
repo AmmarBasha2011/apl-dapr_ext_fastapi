@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة dapr_ext_fastapi للغة APL
 
 مكتبة dapr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dapr`.
